@@ -19,6 +19,7 @@ app.get("/webhook", (req, res) => {
     res.status(200).send(challenge);
   } else {
     res.sendStatus(403);
+    
   }
 });
 
